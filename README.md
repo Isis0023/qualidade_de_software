@@ -1,4 +1,4 @@
-# MedAgenda
+# Qualidade de Software - MedAgenda
 
 Sistema de gerenciamento de consultas clínicas desenvolvido seguindo os princípios de **Clean Architecture** e foco em **alta testabilidade**.
 
